@@ -1,6 +1,6 @@
 cask "libertty" do
-  version "0.7.12"
-  sha256 "6a4d08b36ad61911a5fe8fb2c72f0b476d000f6efe73e93f72b5f9ea16c46e3d"
+  version "0.7.13"
+  sha256 "2dc5b4c2df4e85b5c57fbea12faa530731cd31050eda874372b5a65ffe42b111"
 
   url "https://github.com/ziwangprincex/Libertty/releases/download/v#{version}/Libertty-#{version}.zip"
   name "Libertty"
